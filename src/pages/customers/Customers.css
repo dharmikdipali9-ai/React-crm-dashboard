@@ -1,0 +1,14 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.crm-row {
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.crm-row:hover {
+  background-color: blue !important;
+}
+

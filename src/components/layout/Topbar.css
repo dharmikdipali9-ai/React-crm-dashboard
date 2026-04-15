@@ -1,0 +1,67 @@
+.notification-dropdown {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  width: 280px;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  z-index: 1000;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.dropdown-item-notif {
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.dropdown-item-notif:hover {
+  background: #f1f1f1;
+}
+
+.profile-dropdown {
+  position: absolute;
+  right: 0;
+  top: 50px;
+  width: 220px;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  z-index: 1000;
+}
+
+/* 🌙 DARK MODE */
+.dark-mode {
+  background: #121212;
+  color: white;
+}
+
+.dark-mode .topbar,
+.dark-mode .notification-dropdown,
+.dark-mode .profile-dropdown {
+  background: #1e1e1e;
+  color: white;
+}
+
+.dark-mode input {
+  border: 1px solid #444;
+}
+
+.profile-dropdown .dropdown-item{
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer; /* 👈 THIS LINE */
+  transition: all 0.2s ease;
+}
+
+.topbar {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    justify-content: space-between;
+  }
+}
